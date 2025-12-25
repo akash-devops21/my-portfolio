@@ -1,0 +1,183 @@
+/* ===== Glassmorphism DevOps Portfolio Theme (Fixed .hero and updated background image) ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1f2a44, #3a506b, #5bc0be);
+  min-height: 100vh;
+}
+
+/* Glass containers */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Header styling */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(20, 30, 48, 0.95);
+  color: #e0e0e0;
+  padding: 1rem 0;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #a8c0d8;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Hero section with updated background image */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  text-align: center;
+  padding: 0 1rem;
+  background: 
+    linear-gradient(
+      rgba(31, 42, 68, 0.6),
+      rgba(31, 42, 68, 0.6)
+    ),
+    url('images/backg1.jpeg') center/cover no-repeat;
+}
+
+/* Ensure .hero-card content is above overlay */
+.hero-card {
+  position: relative;
+  z-index: 1;
+}
+
+/* Space between hero details elements */
+.hero-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero .subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero .btn {
+  background: rgba(255, 255, 255, 0.3);
+  color: #000;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  backdrop-filter: blur(5px);
+  transition: background 0.3s, transform 0.3s;
+  margin-top: 1rem;
+}
+
+.hero .btn:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(1.05);
+}
+
+section {
+  padding: 6rem 1rem 3rem;
+  width: 85%;
+  margin: auto;
+}
+
+h2.section-title {
+  font-size: 2rem;
+  color: #e0e0e0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.skills-list, .project-list, .certificate-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.skills-list li, .project-card, .certificate {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  backdrop-filter: blur(5px);
+}
+
+.project-card h3, .certificate h3 {
+  color: #ffdd59;
+  margin-bottom: 0.75rem;
+}
+
+.project-card p, .certificate p {
+  font-size: 0.95rem;
+  color: #f0f0f0;
+}
+
+.project-card a, .certificate a {
+  color: #1e90ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.project-card a:hover, .certificate a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #ccc;
+  background: rgba(20, 30, 48, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
